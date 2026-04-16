@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Adventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud">
+      <h1>Snake Adventure</h1>
+      <div class="stats">
+        <span id="levelLabel">Level: 1</span>
+        <span id="scoreLabel">Score: 0</span>
+        <span id="hpLabel">HP: 3</span>
+        <span id="keysLabel">Keys: 0</span>
+      </div>
+    </header>
+
+    <canvas id="gameCanvas" width="640" height="640" aria-label="Snake Adventure game"></canvas>
+
+    <section class="controls">
+      <p>Move: Arrow Keys or WASD. Pause: P or Escape.</p>
+      <p>Goal: collect keys, unlock doors, survive procedural levels, defeat the boss.</p>
+      <div class="actions">
+        <button id="startBtn" type="button">Start Adventure</button>
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="muteBtn" type="button">Mute</button>
+        <button id="restartBtn" type="button">Restart Run</button>
+      </div>
+    </section>
+
+    <section class="tutorial" aria-labelledby="tutorialTitle">
+      <h2 id="tutorialTitle">Tutorial</h2>
+      <div class="tutorial-grid">
+        <article class="tutorial-card">
+          <h3>How to play</h3>
+          <p>Guide the snake across the map, collect food for score, and keep your HP above zero.</p>
+          <p>Use the edges of the board to wrap to the opposite side instead of dying on contact.</p>
+        </article>
+
+        <article class="tutorial-card">
+          <h3>Adventure features</h3>
+          <p>Each run builds new levels with different wall layouts, enemy routes, and key placement.</p>
+          <p>Collect every key before you try the door. The final stage is a boss arena.</p>
+        </article>
+
+        <article class="tutorial-card">
+          <h3>Blocks and hazards</h3>
+          <p><strong>Wall:</strong> blocks movement.</p>
+          <p><strong>Food:</strong> grows the snake and gives points.</p>
+          <p><strong>Key:</strong> unlocks the exit door.</p>
+          <p><strong>Door:</strong> advances to the next stage.</p>
+          <p><strong>Enemy / Boss:</strong> damages you on contact, with the boss firing projectiles.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
