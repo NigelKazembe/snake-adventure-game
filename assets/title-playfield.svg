@@ -1,0 +1,91 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(280 150) rotate(90) scale(220 320)">
+      <stop stop-color="#312E81" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#312E81" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 540) rotate(90) scale(220 320)">
+      <stop stop-color="#1D4ED8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glowA)"/>
+  <rect width="1280" height="720" fill="url(#glowB)"/>
+
+  <text x="640" y="92" fill="#FDE047" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="48" font-weight="700" text-anchor="middle">Snake Adventure</text>
+  <text x="640" y="132" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="20" text-anchor="middle">Title screen, HUD, wraparound movement, tutorial, and smooth playfield</text>
+
+  <rect x="190" y="170" width="640" height="640" rx="18" fill="#0B1020" stroke="#334155" stroke-width="4"/>
+  <g opacity="0.65">
+    <rect x="190" y="170" width="640" height="640" rx="18" fill="none" stroke="#1F2937" stroke-width="1"/>
+    <path d="M222 202H798" stroke="#1F2937"/>
+    <path d="M222 234H798" stroke="#1F2937"/>
+    <path d="M222 266H798" stroke="#1F2937"/>
+    <path d="M222 298H798" stroke="#1F2937"/>
+    <path d="M222 330H798" stroke="#1F2937"/>
+    <path d="M222 362H798" stroke="#1F2937"/>
+    <path d="M222 394H798" stroke="#1F2937"/>
+    <path d="M222 426H798" stroke="#1F2937"/>
+    <path d="M222 458H798" stroke="#1F2937"/>
+    <path d="M222 490H798" stroke="#1F2937"/>
+    <path d="M222 522H798" stroke="#1F2937"/>
+    <path d="M222 554H798" stroke="#1F2937"/>
+    <path d="M222 586H798" stroke="#1F2937"/>
+    <path d="M222 618H798" stroke="#1F2937"/>
+    <path d="M222 650H798" stroke="#1F2937"/>
+    <path d="M222 682H798" stroke="#1F2937"/>
+    <path d="M222 714H798" stroke="#1F2937"/>
+    <path d="M222 746H798" stroke="#1F2937"/>
+  </g>
+
+  <rect x="254" y="234" width="512" height="512" rx="10" fill="#0F172A" stroke="#475569" stroke-width="3"/>
+  <path d="M286 266H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 330H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 394H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 458H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 522H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 586H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 650H734" stroke="#1F2937" stroke-width="2"/>
+  <path d="M286 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M350 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M414 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M478 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M542 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M606 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M670 266V714" stroke="#1F2937" stroke-width="2"/>
+  <path d="M734 266V714" stroke="#1F2937" stroke-width="2"/>
+
+  <rect x="318" y="362" width="62" height="30" rx="8" fill="#22C55E"/>
+  <rect x="382" y="362" width="62" height="30" rx="8" fill="#16A34A"/>
+  <rect x="446" y="362" width="62" height="30" rx="8" fill="#22C55E"/>
+  <rect x="510" y="362" width="62" height="30" rx="8" fill="#16A34A"/>
+  <rect x="574" y="362" width="62" height="30" rx="8" fill="#22C55E"/>
+  <rect x="638" y="362" width="62" height="30" rx="8" fill="#16A34A"/>
+  <circle cx="669" cy="377" r="8" fill="#052E16"/>
+  <circle cx="700" cy="330" r="10" fill="#EF4444"/>
+  <circle cx="350" cy="554" r="10" fill="#FDE047"/>
+  <rect x="638" y="458" width="28" height="28" rx="6" fill="#F59E0B"/>
+
+  <rect x="886" y="186" width="290" height="150" rx="16" fill="#1F2937" stroke="#334155" stroke-width="2"/>
+  <text x="1021" y="228" fill="#F8FAFC" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="24" font-weight="700" text-anchor="middle">HUD</text>
+  <text x="1008" y="266" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="18">Level: 1</text>
+  <text x="1008" y="292" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="18">Score: 0</text>
+  <text x="1008" y="318" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="18">HP: 3</text>
+
+  <rect x="886" y="360" width="290" height="240" rx="16" fill="#1F2937" stroke="#334155" stroke-width="2"/>
+  <text x="1031" y="400" fill="#F8FAFC" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Tutorial</text>
+  <text x="908" y="438" fill="#FDE047" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16" font-weight="700">Keys</text>
+  <text x="972" y="438" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16">unlock doors</text>
+  <text x="908" y="468" fill="#FDE047" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16" font-weight="700">Walls</text>
+  <text x="972" y="468" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16">block movement</text>
+  <text x="908" y="498" fill="#FDE047" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16" font-weight="700">Boss</text>
+  <text x="972" y="498" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16">fires projectiles</text>
+  <text x="908" y="528" fill="#FDE047" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16" font-weight="700">Wrap</text>
+  <text x="972" y="528" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16">go off one edge</text>
+  <text x="972" y="552" fill="#E5E7EB" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="16">and appear on the other</text>
+</svg>
